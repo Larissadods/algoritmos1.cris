@@ -1,1 +1,2 @@
-# algoritmos1.cris
+- JavaScript I: algoritmos de ordenação
+- Curso da plataforma Alura
