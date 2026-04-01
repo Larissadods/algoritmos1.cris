@@ -1,2 +1,2 @@
 - JavaScript I: algoritmos de ordenação
-- Curso da plataforma Alura
+- Curso da plataforma [Alura](https://www.alura.com.br)
